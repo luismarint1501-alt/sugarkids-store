@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://luismarint1501-alt.github.io/sugarkids-store/sitemap.xml
